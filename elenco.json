@@ -1,0 +1,19 @@
+{
+  "versione": "2026-12-16.1",
+  "data": "2026-12-16",
+  "nota": "Elenco gratuito di LumeScudo. Solo prefissi e numeri di spam, nessun dato personale. L'app lo scarica da sola una volta al giorno.",
+  "numeri": [],
+  "prefissi": [
+    {"p": "+39899", "tipo": "probabile", "nota": "numero a pagamento 899"},
+    {"p": "+39892", "tipo": "probabile", "nota": "numero a pagamento 892"},
+    {"p": "+39895", "tipo": "probabile", "nota": "numero a pagamento 895"},
+    {"p": "+39144", "tipo": "probabile", "nota": "numero a pagamento 144"},
+    {"p": "+39166", "tipo": "probabile", "nota": "numero a pagamento 166"},
+    {"p": "+216", "tipo": "probabile", "nota": "Tunisia: squilli dall'estero (wangiri) segnalati spesso"},
+    {"p": "+222", "tipo": "probabile", "nota": "Mauritania: squilli dall'estero (wangiri) segnalati spesso"},
+    {"p": "+225", "tipo": "probabile", "nota": "Costa d'Avorio: squilli dall'estero (wangiri) segnalati spesso"},
+    {"p": "+231", "tipo": "probabile", "nota": "Liberia: squilli dall'estero (wangiri) segnalati spesso"},
+    {"p": "+232", "tipo": "probabile", "nota": "Sierra Leone: squilli dall'estero (wangiri) segnalati spesso"},
+    {"p": "+234", "tipo": "probabile", "nota": "Nigeria: squilli dall'estero (wangiri) segnalati spesso"}
+  ]
+}
